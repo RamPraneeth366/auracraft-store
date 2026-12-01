@@ -1,0 +1,13 @@
+{
+  "name": "auracraft-ecommerce",
+  "version": "1.0.0",
+  "description": "AuraCraft Everyday Lifestyle & Accessories E-Commerce Store with Firebase, Supabase, Razorpay, and Shiprocket integrations",
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "python -m http.server 3000 --directory public"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "razorpay": "^2.9.4"
+  }
+}
